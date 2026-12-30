@@ -1,0 +1,27 @@
+{
+  "instance": "fluxer.gg",
+  "hub_name": "GTA6-Compatibility-Community",
+  "channels": [
+    {
+      "channel_name": "larp-cnf-releases",
+      "runner_track": "LARP-CNF",
+      "build_tag": "larp-1.3.1",
+      "gpu_vendors": ["nvidia", "amd"],
+      "sha256": "8a4f9b2c1e7d6a03b5e1c9d4f2a7b8019c3d4e5f60718293a4b5c6d7e8f9012a"
+    },
+    {
+      "channel_name": "victory-d3d12-nightly",
+      "runner_track": "VIctory",
+      "build_tag": "vic-0.9.4",
+      "gpu_vendors": ["nvidia", "intel-arc"],
+      "sha256": "3c7e1a904b2d5f861e09a4c7d2b5f8e103948576a1b2c3d4e5f60718293a4b5c"
+    },
+    {
+      "channel_name": "americas-launcher-feed",
+      "runner_track": "Americas",
+      "build_tag": "am-2.1.0",
+      "gpu_vendors": ["nvidia", "amd", "intel-arc"],
+      "sha256": "f01e2d3c4b5a69788796a5b4c3d2e1f001928374655647382910abcdef123456"
+    }
+  ]
+}
